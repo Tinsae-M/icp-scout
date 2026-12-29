@@ -2,7 +2,7 @@
 
 A [Claude Code](https://claude.com/claude-code) skill that qualifies B2B companies before outreach.
 
-![ICP Scout scores a list of companies against your ICP and buying signals](assets/preview.png)
+![ICP Scout scores a list of companies against your ICP and buying signals](assets/banner.png)
 
 Give it a list of companies and it will:
 
