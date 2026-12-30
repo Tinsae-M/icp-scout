@@ -1,0 +1,4 @@
+# Keep your own results and client data out of git
+icp_scout_out/
+my-icp.md
+.DS_Store
